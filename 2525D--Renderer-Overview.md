@@ -9,8 +9,6 @@ Library available here:
 1.1 FEATURES
 ------------
 
-The Android version of the Mil-Std Symbology Renderer supports rendering of single & multi point symbology. Single points as a BufferedImage or SVG. Multipoints as GeoJSON or a collection of points and other information that will enable the user to render.
-
 Much of the API is the same between Android, Java and JavaScript. Differences will be noted.
 
 1.2 System Requirements
