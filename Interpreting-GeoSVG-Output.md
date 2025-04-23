@@ -62,3 +62,33 @@ WebRenderer.RenderSymbol2D("id", "Base Camp", "Control Measure / Command and Con
   </g>
 </svg>
 ```
+  
+# 4 Plotting SVG symbols in Cesium  
+The following function is an example of how to plot the SVG output with cesium  
+```
+function renderMPSVG(svg: string, viewer: Cesium.Viewer) {
+  if (svg.includes('"type":"error"')) {
+    const errorJSON = JSON.parse(svg);
+    console.log(errorJSON.error);
+    return;
+  } else if (svg == '<svg width="2px" height="2px" xmlns="http://www.w3.org/2000/svg" version="1.1"></svg>') {
+    console.log("Received empty SVG");
+    return;
+  }
+
+  let north = parseFloat(svg.substring(svg.indexOf("<north>") + "<north>".length, svg.indexOf("</north>")));
+  let south = parseFloat(svg.substring(svg.indexOf("<south>") + "<south>".length, svg.indexOf("</south>")));
+  let east = parseFloat(svg.substring(svg.indexOf("<east>") + "<east>".length, svg.indexOf("</east>")));
+  let west = parseFloat(svg.substring(svg.indexOf("<west>") + "<west>".length, svg.indexOf("</west>")));
+
+  // Safely encode SVG
+  svg = "data:image/svg+xml;base64," + btoa(String.fromCodePoint(...new TextEncoder().encode(svg)))
+
+  viewer.entities.add({
+    rectangle: {
+      coordinates: Cesium.Rectangle.fromDegrees(west, south, east, north),
+      material: new Cesium.ImageMaterialProperty({ image: svg }),
+    },
+  });
+}
+```
