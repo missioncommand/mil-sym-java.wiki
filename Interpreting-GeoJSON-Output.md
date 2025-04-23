@@ -1,4 +1,5 @@
-# Interpreting [GeoJSON](https://geojson.org/) Output 
+[GeoJSON](https://geojson.org/)  
+[The GeoJSON Specification (RFC 7946)](https://tools.ietf.org/html/rfc7946)
 
 # 1 Included Data 
 
