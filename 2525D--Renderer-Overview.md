@@ -143,14 +143,14 @@ sample output:
 
 ```SVG
 <svg xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)" version="1.1" width="50" height="33" viewBox="0 0 50 33">  
-<desc>25 16 0.0 0.0 50.0 33.561641693115234 0.0 0.0 50.0 33.0</desc>  
-<metadata>  
-<symbolID>110310000012040100000000000000</symbolID>  
-<anchor>25 16</anchor>  
-<symbolBounds>0.0 0.0 50.0 33.561641693115234</symbolBounds>  
-<imageBounds>0.0 0.0 50.0 33.0</imageBounds>  
-</metadata>  
-<g transform="translate(-16.92904107009099,-37.46575314551592) scale(0.1369863,0.1369863)"><g id="0\_310\_0"><rect fill="#80E0FF" height="240" id="\_x3C\_path\_x3E\_" stroke="#000000" stroke-width="5" width="360" x="126.082" y="276"/></g><g id="10120401\_1"><polyline fill="none" id="symbol" points="126.5,515.5 306,280.5 485.5,515.5 " stroke="#000000" stroke-width="5"/><path d="M246,349.705c-60,0-60,92.545,0,92.545h120c60,0,60-92.545,0-92.545H246 L246,349.705z" fill="none" stroke="#000000" stroke-width="5"/></g></g>  
+   <desc>25 16 0.0 0.0 50.0 33.561641693115234 0.0 0.0 50.0 33.0</desc>  
+   <metadata>  
+      <symbolID>110310000012040100000000000000</symbolID>  
+      <anchor>25 16</anchor>  
+      <symbolBounds>0.0 0.0 50.0 33.561641693115234</symbolBounds>  
+      <imageBounds>0.0 0.0 50.0 33.0</imageBounds>  
+   </metadata>  
+   <g transform="translate(-16.92904107009099,-37.46575314551592) scale(0.1369863,0.1369863)"><g id="0\_310\_0"><rect fill="#80E0FF" height="240" id="\_x3C\_path\_x3E\_" stroke="#000000" stroke-width="5" width="360" x="126.082" y="276"/></g><g id="10120401\_1"><polyline fill="none" id="symbol" points="126.5,515.5 306,280.5 485.5,515.5 " stroke="#000000" stroke-width="5"/><path d="M246,349.705c-60,0-60,92.545,0,92.545h120c60,0,60-92.545,0-92.545H246 L246,349.705z" fill="none" stroke="#000000" stroke-width="5"/></g></g>  
 </svg>
 ```
 
