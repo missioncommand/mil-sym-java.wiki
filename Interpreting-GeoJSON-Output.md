@@ -147,7 +147,7 @@
 
 WebRenderer.RenderSymbol2D("id", "Base Camp", "Control Measure / Command and Control Areas", "110325000012050000000000000000", "49.3,19.8 49.2,19.4 49.6,19.4 49.7,19.8", 1200, 900, "49.0,19.0,50.0,20.0", new HashMap<>(), new HashMap<>(), WebRenderer.OUTPUT_FORMAT_GEOJSON); 
 
-```
+```JSON
 {
   "type": "FeatureCollection",
   "features": [
@@ -243,7 +243,7 @@ WebRenderer.RenderSymbol2D("id", "Base Camp", "Control Measure / Command and Con
 
 Cesium does not include colors, labels, fills and image modifiers from GeoJSON. The following function adds any missing features to each entity. 
 
-```
+```Javascript
 async function renderGeojson(geo_json_str: string, viewer: Cesium.Viewer) {
   const geo_json = JSON.parse(geo_json_str)
 
