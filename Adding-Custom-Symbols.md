@@ -25,6 +25,8 @@ MilStdIconRenderer.getInstance().AddCustomSymbol(mi,si);
 ```
 
 
-1. Your symbol can now be drawn like any other unit:
+1. Your symbol can now be drawn like any other unit:  
+```Java
 String svgCustom = MilStdIconRenderer.getInstance().RenderSVG("130310000016570000000000000000",modifiers, attributes)  
+```
 ![image](https://github.com/user-attachments/assets/bfec1b2f-4e5b-4324-a3f9-5bb5b36b8cf8)
