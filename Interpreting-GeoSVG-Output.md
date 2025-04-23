@@ -1,6 +1,6 @@
 # 1 Returned SVG Layout  
 
-```
+```SVG
 <svg width="width" height="height" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" version="1.1">  
   <metadata>
     Metadata explained below
@@ -36,7 +36,7 @@ The <metadata> tag contains information to help plot the SVG on a map. Either th
 # 3 Example SVG Output  
 WebRenderer.RenderSymbol2D("id", "Base Camp", "Control Measure / Command and Control Areas", "110325000012050000000000000000", "49.3,19.8 49.2,19.4 49.6,19.4 49.7,19.8", 1200, 900, "49.0,19.0,50.0,20.0", new HashMap<>(), new HashMap<>(), WebRenderer.OUTPUT_FORMAT_GEOSVG);  
 
-```
+```SVG
 <svg width="604.0px" height="364.0px" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" version="1.1">
   <metadata>
     <id>id</id>
@@ -65,7 +65,7 @@ WebRenderer.RenderSymbol2D("id", "Base Camp", "Control Measure / Command and Con
   
 # 4 Plotting SVG symbols in Cesium  
 The following function is an example of how to plot the SVG output with cesium  
-```
+```Javascript
 function renderMPSVG(svg: string, viewer: Cesium.Viewer) {
   if (svg.includes('"type":"error"')) {
     const errorJSON = JSON.parse(svg);
