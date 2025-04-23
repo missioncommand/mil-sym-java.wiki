@@ -12,7 +12,8 @@ Below is an example:
 "<g id=\"10165700\"><text font-family=\"sans-serif\" fill=\"red\" font-size=\"89\" x=\"192\" y=\"428\">MWR</text></g>"   
 
 
-1. Next we will add the symbol using calls to the renderer library (Java example)
+1. Next we will add the symbol using calls to the renderer library (Java example)  
+```Java
 //Get modifiers from an existing symbol in the same symbol set
 MSInfo miBase = MSLookup.getInstance().getMSLInfo("10160000",SymbolID.Version_2525E);
 //Create new MSInfo object
@@ -21,6 +22,7 @@ MSInfo mi = new MSInfo(SymbolID.Version_2525E,"10", "Sustainment","TEST","","165
 SVGInfo si = new SVGInfo("10165700", new Rectangle2D.Double(198.0,365.0,215.0,64.0),"<g id=\"10165700\"><text font-family=\"sans-serif\" fill=\"red\" font-size=\"89\" x=\"192\" y=\"428\">MWR</text></g>");
 //Add symbol to the renderer
 MilStdIconRenderer.getInstance().AddCustomSymbol(mi,si);   
+```
 
 
 1. Your symbol can now be drawn like any other unit:
