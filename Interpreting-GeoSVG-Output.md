@@ -25,16 +25,40 @@ The <metadata> tag contains information to help plot the SVG on a map. Either th
 | geoTR| number,number | Top right coordinate point to place SVG |
 | geoBL| number,number | Bottom left coordinate point to place SVG |
 | north| number | Latitude to place top edge of SVG |
-| north| number | Latitude to place top edge of SVG |
-| north| number | Latitude to place top edge of SVG |
-| fontColor  | string | Hex string such as"#000000" |
-| fontSize  | string | Example: "12 pt" |
-| fontFamily  | string | Example: "arial, sans-serif" |
-| fontWeight  | string | "bold" or "normal" |
-| labelAlign  | string | "left" "center" or "right" |
-| labelXOffset| number | 0 |
-| labelYOffset| number | 0 |
-| labelOutlineColor  | string | Hex string such as "#000000" |
-| labelOutlineWidth  | number | Example: 4 |
-| rotation| number | Text rotation in degrees |
-| angle| number | Same value as rotation |
+| south| number | Latitude to place bottom edge of SVG |
+| east| number | Longitude to place right edge of SVG |
+| west| number | Longitude to place left edge of SVG |
+| wasClipped| boolean| True if the rendered symbol fit inside the bounding box |
+| width| number | Pixel width of image |
+| height| number | Pixel height of image |  
+  
+
+# 3 Example SVG Output  
+WebRenderer.RenderSymbol2D("id", "Base Camp", "Control Measure / Command and Control Areas", "110325000012050000000000000000", "49.3,19.8 49.2,19.4 49.6,19.4 49.7,19.8", 1200, 900, "49.0,19.0,50.0,20.0", new HashMap<>(), new HashMap<>(), WebRenderer.OUTPUT_FORMAT_GEOSVG);  
+
+```
+<svg width="604.0px" height="364.0px" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" version="1.1">
+  <metadata>
+    <id>id</id>
+    <name>Base Camp</name>
+    <description>Control Measure / Command and Control Areas</description>
+    <symbolID>110325000012050000000000000000</symbolID>
+    <geoTL>49.19833333333333 19.802222222222223</geoTL>
+    <geoBR>49.70166666666667 19.397777777777776</geoBR>
+    <geoTR>49.70166666666667 19.802222222222223</geoTR>
+    <geoBL>49.19833333333333 19.397777777777776</geoBL>
+    <north>19.802222222222223</north>
+    <south>19.397777777777776</south>
+    <east>49.70166666666667</east>
+    <west>49.19833333333333</west>
+    <wasClipped>false</wasClipped>
+    <width>604.0</width>
+    <height>364.0</height>
+  </metadata>
+  <g transform="translate(-238.0,-178.0)">
+    <path d="M360.0 180.0L240.0 540.0L720.0 540.0L840.0 180.0L360.0 180.0" stroke="#000000" stroke-width="3" stroke-linecap="round" fill="none" />
+    <text x="540.0" y="366.0" font-family="arial" font-size="12px" font-weight="bold" alignment-baseline="middle" stroke-miterlimit="3" text-anchor="middle" stroke="#FFFFFF" stroke-width="3.0" fill="none">BC</text>
+    <text x="540.0" y="366.0" font-family="arial" font-size="12px" font-weight="bold" alignment-baseline="middle" stroke-miterlimit="3" text-anchor="middle" fill="#000000">BC</text>
+  </g>
+</svg>
+```
