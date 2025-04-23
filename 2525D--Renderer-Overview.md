@@ -26,10 +26,10 @@ Java Targeting Java 8.
 The “RendererSettings” object will let you set some default rendering values. It is accessible at "armyc2.c5isr.renderer.utilities.RendererSettings”.
 
 ```Java
-    RendererSettings.getInstance().setCacheEnabled(true); //Does not apply to JavaScript or SVG Rendering
-    //Initialize the Icon Renderer.C5Ren.initialize(path); //JavaScript only
-    MilStdIconRenderer mir = MilStdIconRenderer.getInstance();
-    mir.init(this); //Android only
+RendererSettings.getInstance().setCacheEnabled(true); //Does not apply to JavaScript or SVG Rendering
+//Initialize the Icon Renderer.C5Ren.initialize(path); //JavaScript only
+MilStdIconRenderer mir = MilStdIconRenderer.getInstance();
+mir.init(this); //Android only
 ```
 
 2.2 SINGLEPOINT ICON SYMBOLOGY
@@ -38,37 +38,41 @@ The “RendererSettings” object will let you set some default rendering values
 Singlepoint rendering is provided by the MilStdIconRenderer object  
 You would typically render a single point via the code snippet below:
 
-    //Android and Java ports only:ImageInfo ii = armyc2.c5isr.renderer.MilStdIconRenderer.Render("110310000012080000000000000000", modifiers, attributes);  //All 3 ports:
+```Java
+//Android and Java ports only:ImageInfo ii = armyc2.c5isr.renderer.MilStdIconRenderer.Render("110310000012080000000000000000", modifiers, attributes);  
 
-    SVGSymbolInfo si = armyc2.c5isr.renderer.MilStdIconRenderer.RenderSVG("110310000012080000000000000000", modifiers, attributes); 
+//All 3 ports:  
+SVGSymbolInfo si = armyc2.c5isr.renderer.MilStdIconRenderer.RenderSVG("110310000012080000000000000000", modifiers, attributes); 
+```
 
 ### 3.2.1 SETTING MODIFIERS
 
 “modifiers” is a Map which can contain Mil-Std modifiers. The modifiers can be set like this:
 
-  
-`import armyc2.c5isr.renderer.utilities.Modifiers;` 
+```Java  
+import armyc2.c5isr.renderer.utilities.Modifiers;
 
-    Map<String, String> modifiers = new HashMap<String, String>();  
-    modifiers.put(Modifier.C_QUANTITY, "10");  
-    modifiers.put(Modifiers.H_ADDITIONAL_INFO_1, "H");  
-    modifiers.put(Modifiers.H1_ADDITIONAL_INFO_2, "H1");  
-    //or like this for Single Point Tactical Graphics:  
-    modifiers.put(Modifiers.H2_ADDITIONAL_INFO_3, "H2") 
-    //or like this for Multi Point Tactical Graphics:  
-    //(comma delimited for modifiers with multiple values)
-    modifiers.put(Modifiers.AM_DISTANCE, "1000,2000,3000"); 
-    
-
+Map<String, String> modifiers = new HashMap<String, String>();  
+modifiers.put(Modifier.C_QUANTITY, "10");  
+modifiers.put(Modifiers.H_ADDITIONAL_INFO_1, "H");  
+modifiers.put(Modifiers.H1_ADDITIONAL_INFO_2, "H1");  
+//or like this for Single Point Tactical Graphics:  
+modifiers.put(Modifiers.H2_ADDITIONAL_INFO_3, "H2") 
+//or like this for Multi Point Tactical Graphics:  
+//(comma delimited for modifiers with multiple values)
+modifiers.put(Modifiers.AM_DISTANCE, "1000,2000,3000"); 
+```
   
 
 ### 3.2.2 SETTING ATTRIBUTES
 
 Attributes will override any defaults set in RendererSettings.
 
-    Map<String, String> attributes = new HashMap<String, String>();
-    attributes.put(MilStdAttributes.PixelSize, "60");  
-    attributes.put(MilStdAttributes.KeepUnitRatio, "true");  
+```Java
+Map<String, String> attributes = new HashMap<String, String>();
+attributes.put(MilStdAttributes.PixelSize, "60");  
+attributes.put(MilStdAttributes.KeepUnitRatio, "true");  
+```
 
 MilStdAttributes.java contains all the modifier key constants for the attributes that can be applied to rendering.
 
@@ -94,8 +98,9 @@ ICON=true, will result in a symbol that is stripped of display & text modifiers 
 
 Looking back at the call to render, you’ll see you get an object back. This object contains the image along with some information about the image.
 
-    ImageInfo ii = armyc2.c5isr.renderer.MilStdIconRenderer.RenderIcon("SUGDUSAT----***", modifiers, attributes);  
-    
+```Java
+ImageInfo ii = armyc2.c5isr.renderer.MilStdIconRenderer.RenderIcon("SUGDUSAT----***", modifiers, attributes);  
+```
 
 What is returned is the ImageInfo object and it has the following functions available:
 
@@ -123,7 +128,9 @@ Returns an ImageInfo object where space is added as necessary to make the image 
 
 Looking back at the call to render, you’ll see you get an object back. This object contains the SVG string along with some information about the image.
 
-    SVGSymbolInfo si = armyc2.c5isr.renderer.MilStdIconRenderer.RenderSVG("110310000012080000000000000000", modifiers, attributes); 
+```Java
+SVGSymbolInfo si = armyc2.c5isr.renderer.MilStdIconRenderer.RenderSVG("110310000012080000000000000000", modifiers, attributes); \
+```
 
 #### 3.2.4.1 getSVG()
 
@@ -134,16 +141,18 @@ The same information is also available in the more formal <metadata> tag.
 
 sample output:
 
-    <svg xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)" version="1.1" width="50" height="33" viewBox="0 0 50 33">  
-    <desc>25 16 0.0 0.0 50.0 33.561641693115234 0.0 0.0 50.0 33.0</desc>  
-    <metadata>  
-    <symbolID>110310000012040100000000000000</symbolID>  
-    <anchor>25 16</anchor>  
-    <symbolBounds>0.0 0.0 50.0 33.561641693115234</symbolBounds>  
-    <imageBounds>0.0 0.0 50.0 33.0</imageBounds>  
-    </metadata>  
-    <g transform="translate(-16.92904107009099,-37.46575314551592) scale(0.1369863,0.1369863)"><g id="0\_310\_0"><rect fill="#80E0FF" height="240" id="\_x3C\_path\_x3E\_" stroke="#000000" stroke-width="5" width="360" x="126.082" y="276"/></g><g id="10120401\_1"><polyline fill="none" id="symbol" points="126.5,515.5 306,280.5 485.5,515.5 " stroke="#000000" stroke-width="5"/><path d="M246,349.705c-60,0-60,92.545,0,92.545h120c60,0,60-92.545,0-92.545H246 L246,349.705z" fill="none" stroke="#000000" stroke-width="5"/></g></g>  
-    </svg>
+```SVG
+<svg xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)" version="1.1" width="50" height="33" viewBox="0 0 50 33">  
+<desc>25 16 0.0 0.0 50.0 33.561641693115234 0.0 0.0 50.0 33.0</desc>  
+<metadata>  
+<symbolID>110310000012040100000000000000</symbolID>  
+<anchor>25 16</anchor>  
+<symbolBounds>0.0 0.0 50.0 33.561641693115234</symbolBounds>  
+<imageBounds>0.0 0.0 50.0 33.0</imageBounds>  
+</metadata>  
+<g transform="translate(-16.92904107009099,-37.46575314551592) scale(0.1369863,0.1369863)"><g id="0\_310\_0"><rect fill="#80E0FF" height="240" id="\_x3C\_path\_x3E\_" stroke="#000000" stroke-width="5" width="360" x="126.082" y="276"/></g><g id="10120401\_1"><polyline fill="none" id="symbol" points="126.5,515.5 306,280.5 485.5,515.5 " stroke="#000000" stroke-width="5"/><path d="M246,349.705c-60,0-60,92.545,0,92.545h120c60,0,60-92.545,0-92.545H246 L246,349.705z" fill="none" stroke="#000000" stroke-width="5"/></g></g>  
+</svg>
+```
 
 NOTE: For SVG output, the default san-serif font on an Android device will be different than san-serif on a windows device. Since these fonts have different measurements, it's possible an SVG generated on Android may not look quite right on a windows machine.
 
@@ -183,6 +192,7 @@ KML (deprecated, use GeoJson going forward) & MilStd Symbol rendering example:
 
 (Also, symbology standard will be going away as a parameter as that value is baked into the 2525D symbol code)
 
+```Java
     //SECTOR RANGE FAN EXAMPLE/////////////////////////////////  
     
         	String id = "id";  
@@ -227,6 +237,7 @@ KML (deprecated, use GeoJson going forward) & MilStd Symbol rendering example:
     //mShapes.get(0).getModifierString();
     //mShapes.get(0).getModifierPosition();
     //mShapes.get(0).getModifierAngle();
+```
 
 ### 3.3.1 REQUIRED PARAMETERS FOR MULTIPOINT SYMBOLOGY
 
