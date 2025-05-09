@@ -1,4 +1,4 @@
-It is possible to add custom symbols to be used in unit frames.  This feature is limited to the three ports and isn't available in the web service.
+It is possible to add custom symbols to be used in unit frames. 
 
 1. Decide what your symbol will be and where it will go amongst the existing symbol.  This feature will not let you overwrite an existing symbol.
 For the example, we will add a symbol under Land Unit, Sustainment (symbol set 10, entity code 160000).
