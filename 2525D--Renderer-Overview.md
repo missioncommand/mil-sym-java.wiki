@@ -1,4 +1,4 @@
-Library available here:
+Library available here:  
 [Maven Central: mil-sym-java](https://central.sonatype.com/artifact/io.github.missioncommand/mil-sym-java)
 
 [JavaDocs](https://missioncommand.github.io/javadoc/2525D/java/index.html)
