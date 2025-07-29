@@ -229,17 +229,17 @@ JavaRenderer-#.#.#.jar
 RendererPluginInterface-#.#.#.jar  
 mil-sym-renderer-#.#.#.jar  
 
-A code sample is available [here](https://github.com/missioncommand/mil-sym-java/tree/master/samples).
+A code sample is available [here](https://github.com/missioncommand/old-mil-sym-java/tree/master/samples).
 
 ## 6.1 Configuration  
-[ArmyC2.C2SD.Utilties.RendererSettings](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/RendererSettings.java) is home to most of your rendering options.
+[ArmyC2.C2SD.Utilties.RendererSettings](https://github.com/missioncommand/old-mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/RendererSettings.java) is home to most of your rendering options.
 
 You can set them as follows:  
     RendererSettings.getInstance().setSymbologyStandard(RendererSettings.Symbology_2525C);  
     RendererSettings.getInstance().setTextOutlineWidth(1);  
 
 ## 6.2 Rendering Single Point Images
-Below is a usage snippet.  Refer to [DrawUnit()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L211) and [DrawTG()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L265) in the [sample code](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java) for more detail.  
+Below is a usage snippet.  Refer to [DrawUnit()](https://github.com/missioncommand/old-mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L211) and [DrawTG()](https://github.com/missioncommand/old-mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L265) in the [sample code](https://github.com/missioncommand/old-mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java) for more detail.  
 
     SECRenderer sr = sec.web.renderer.SECRenderer.getInstance();  
     String symbolID = "SFGP-----------";
@@ -251,13 +251,13 @@ Below is a usage snippet.  Refer to [DrawUnit()](https://github.com/missioncomma
     PNGInfo pi = sr.getMilStdSymbolImage(symolID, params);  
     
 
-Once you have a [PNGInfo](https://github.com/missioncommand/mil-sym-java/blob/master/renderer/mil-sym-renderer/src/main/java/sec/web/renderer/utilities/PNGInfo.java) object, you can get the BufferedImage object, save the image to a file, get a squared version of the image (good for icons or tree nodes) and get the point of the image that should be the anchor when placing it on a map.
+Once you have a [PNGInfo](https://github.com/missioncommand/old-mil-sym-java/blob/master/renderer/mil-sym-renderer/src/main/java/sec/web/renderer/utilities/PNGInfo.java) object, you can get the BufferedImage object, save the image to a file, get a squared version of the image (good for icons or tree nodes) and get the point of the image that should be the anchor when placing it on a map.
 
-Other objects of interest are [MilStdAttributes](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/MilStdAttributes.java), [ModifiersUnits](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/ModifiersTG.java), [ModifiersTG](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/ModifiersTG.java), and [SECRenderer](https://github.com/missioncommand/mil-sym-java/blob/master/renderer/mil-sym-renderer/src/main/java/sec/web/renderer/SECRenderer.java).  
+Other objects of interest are [MilStdAttributes](https://github.com/missioncommand/old-mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/MilStdAttributes.java), [ModifiersUnits](https://github.com/missioncommand/old-mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/ModifiersTG.java), [ModifiersTG](https://github.com/missioncommand/old-mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/ModifiersTG.java), and [SECRenderer](https://github.com/missioncommand/old-mil-sym-java/blob/master/renderer/mil-sym-renderer/src/main/java/sec/web/renderer/SECRenderer.java).  
 
 
 ## 6.3 Rendering Multi Point Symbols
-Refer to [generateAmbushKML()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L304) and [generateSectorRangeFanKML()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L377) in the [sample code](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java) for more detail.  
+Refer to [generateAmbushKML()](https://github.com/missioncommand/old-mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L304) and [generateSectorRangeFanKML()](https://github.com/missioncommand/old-mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L377) in the [sample code](https://github.com/missioncommand/old-mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java) for more detail.  
 
     	private void generateAmbushKML() {
 		try {
@@ -329,4 +329,4 @@ maxPoints – the max # of points the symbol can have.  Assume any value over 10
 modifiers – a string like “T.T1.W.” which shows which modifiers the symbol can have.  
 
 ##### 6.4.2.2.5	DRAWCATEGORY
-drawCategory – an integer representing the type of symbol that is being drawn.  These constants can be found in [SymbolDef.java](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/SymbolDef.java#L34).  Based on these constants, you’ll know what symbols have required modifiers.  For instance, DRAW_CATEGORY_TWO_POINT_RECT_PARAMETERED_AUTOSHAPE: 20, is a symbol that requires one AM value.  These requirements are described in SymbolDefTable.js as well.
+drawCategory – an integer representing the type of symbol that is being drawn.  These constants can be found in [SymbolDef.java](https://github.com/missioncommand/old-mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/SymbolDef.java#L34).  Based on these constants, you’ll know what symbols have required modifiers.  For instance, DRAW_CATEGORY_TWO_POINT_RECT_PARAMETERED_AUTOSHAPE: 20, is a symbol that requires one AM value.  These requirements are described in SymbolDefTable.js as well.
