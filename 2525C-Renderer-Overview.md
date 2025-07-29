@@ -12,26 +12,27 @@ Initial Document	12/18/2012
 Updated			02/24/2014  
 Updated			03/19/2014  - Added Section 5, Render library usage in an application.  
 Updated			12/03/2018  - Updated broken links, made some small corrections.
+Updated			07/29/2025  - Fixed TOC
 
-[1 Overview](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#1overview)  
-[1.1 Features](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#11features)  
-[1.2 System Requirements](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#12system-requirements)  
-[2 Setting up the Mil Symbology Web Application](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#2setting-up-the-mil-symbology-web-application)  
-[2.1 What is Included in the Mil-Symbology-Renderer.war FILE](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#21whats-included-in-the-mil-symbology-rendererwar-file)  
-[2.2 Deploying the Mil Symbology Renderer Service on Tomcat](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#22deploying-the-mil-symbology-renderer-service-on-tomcat)  
-[3 Using the Rest Service for Requesting Icons](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#3using-the-rest-service-for-requesting-icons)  
-[3.1 Overview](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#31overview)  
-[3.2 Single Coordinate Icon Based Symbology](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#32single-coordinate-icon-based-symbology)  
-[3.3 Additional Parameters for IMAGES](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#33additional-parameters-for-images)  
-[3.4 Additional Parameters for KML](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#34additional-parameters-for-kml)  
-[3.5 Getting Extent information for Single Point Images](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#35getting-extent-information-for-single-point-images)  
-[4 Using the Rest Service for Generating Multipoint Symbology KML](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#4using-the-rest-service-for-generating-multipoint-symbology-kml)  
-[4.1 Overview](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#41overview)  
-[4.2 Multiple Coordinate KML Based Symbology](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#42multiple-coordinate-kml-based-symbology)  
-[4.3 Required Parameters for Multipoint Symbology](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#43required-parameters-for-multipoint-symbology)  
-[4.4 Additional Parameters for Multipoint Symbology](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#44additional-parameters-for-multipoint-symbology)  
-[5 Running the Web Service as a local desktop service](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#5-running-the-web-service-as-a-local-desktop-service)  
-[6 Using the Rendering Libraries in an Application](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#6-using-the-rendering-libraries-in-an-application)  
+[1 Overview](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#1overview)  
+[1.1 Features](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#11features)  
+[1.2 System Requirements](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#12system-requirements)  
+[2 Setting up the Mil Symbology Web Application](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#2setting-up-the-mil-symbology-web-application)  
+[2.1 What is Included in the Mil-Symbology-Renderer.war FILE](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#21whats-included-in-the-mil-symbology-rendererwar-file)  
+[2.2 Deploying the Mil Symbology Renderer Service on Tomcat](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#22deploying-the-mil-symbology-renderer-service-on-tomcat)  
+[3 Using the Rest Service for Requesting Icons](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#3using-the-rest-service-for-requesting-icons)  
+[3.1 Overview](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#31overview)  
+[3.2 Single Coordinate Icon Based Symbology](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#32single-coordinate-icon-based-symbology)  
+[3.3 Additional Parameters for IMAGES](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#33additional-parameters-for-images)  
+[3.4 Additional Parameters for KML](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#34additional-parameters-for-kml)  
+[3.5 Getting Extent information for Single Point Images](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#35getting-extent-information-for-single-point-images)  
+[4 Using the Rest Service for Generating Multipoint Symbology KML](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#4using-the-rest-service-for-generating-multipoint-symbology-kml)  
+[4.1 Overview](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#41overview)  
+[4.2 Multiple Coordinate KML Based Symbology](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#42multiple-coordinate-kml-based-symbology)  
+[4.3 Required Parameters for Multipoint Symbology](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#43required-parameters-for-multipoint-symbology)  
+[4.4 Additional Parameters for Multipoint Symbology](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#44additional-parameters-for-multipoint-symbology)  
+[5 Running the Web Service as a local desktop service](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#5-running-the-web-service-as-a-local-desktop-service)  
+[6 Using the Rendering Libraries in an Application](https://github.com/missioncommand/mil-sym-java/wiki/2525C-Renderer-Overview#6-using-the-rendering-libraries-in-an-application)  
 
 # 1	OVERVIEW #
 
