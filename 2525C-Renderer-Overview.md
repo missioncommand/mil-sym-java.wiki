@@ -1,5 +1,5 @@
-Library available here: [Maven Central: mil-sym-renderer](https://central.sonatype.com/artifact/io.github.missioncommand/mil-sym-renderer/0.1.41)  
-Web Service available here: [Maven Central: mil-sym-service](https://central.sonatype.com/artifact/io.github.missioncommand/mil-sym-service/0.1.41)
+Library available here: [Maven Central: mil-sym-renderer](https://central.sonatype.com/artifact/io.github.missioncommand/mil-sym-renderer)  
+Web Service available here: [Maven Central: mil-sym-service](https://central.sonatype.com/artifact/io.github.missioncommand/mil-sym-service)
 
 **MIL SYMBOLOGY JAVA RENDERER**
 
