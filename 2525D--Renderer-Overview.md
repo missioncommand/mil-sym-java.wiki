@@ -217,10 +217,11 @@ KML (deprecated, use GeoJson going forward) & MilStd Symbol rendering example:
             Map<String, String> attributes = new HashMap<String, String>();  
             attributes.put(MilStdAttributes.LineColor, "ffff0000");  
     		
-    
+    //As MilStdSymbol
     MilStdSymbol flot = WebRenderer.RenderMultiPointAsMilStdSymbol(id, name, description, symbolCode, controlPoints, altitudeMode, scale, bbox, modifiers, attributes);  
 
-    String json = WebRenderer.RenderMultiPointAsMilStdSymbol(id, name, description, symbolCode, controlPoints, altitudeMode, scale, bbox, modifiers, attributes, WebRenderer.OUTPUT_FORMAT_GEOJSON);  
+    //As GeoJSON
+    String json = WebRenderer.RenderSymbol(id, name, description, symbolCode, controlPoints, altitudeMode, scale, bbox, modifiers, attributes, WebRenderer.OUTPUT_FORMAT_GEOJSON);  
     
     //[MilStdSymbol]() is an object that contains the information necessary to render.  
     
