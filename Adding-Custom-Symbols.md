@@ -79,7 +79,3 @@ Octagon Vertical:
 </g>
 </svg>
 ```
-
-
-
-<img width="580" height="19" alt="image" src="https://github.com/user-attachments/assets/83ba76a2-2ef0-48ac-b44d-bdb5369aed8e" />
