@@ -1,7 +1,12 @@
-Library available here:  
-[Maven Central: mil-sym-java](https://central.sonatype.com/artifact/io.github.missioncommand/mil-sym-java)
+Libraries available here:  
+[Maven Central: mil-sym-java](https://central.sonatype.com/artifact/io.github.missioncommand/mil-sym-java)  
+[Maven Central: mil-sym-android](https://central.sonatype.com/artifact/io.github.missioncommand/mil-sym-android)  
+[NPM: mil-sym-ts (node)](https://www.npmjs.com/package/@armyc2.c5isr.renderer/mil-sym-ts)  
+[NPM: mil-sym-ts-web](https://www.npmjs.com/package/@armyc2.c5isr.renderer/mil-sym-ts-web)  
 
-[JavaDocs](https://missioncommand.github.io/javadoc/2525D/java/index.html)
+[JavaDocs Java](https://missioncommand.github.io/javadoc/2525D/java/index.html)  
+[JavaDocs Android](https://missioncommand.github.io/javadoc/2525D/android/index.html)  
+[JavaDocs TypeScript](https://missioncommand.github.io/javadoc/2525D/typescript/index.html)  
 
 1 OVERVIEW
 ==========
