@@ -78,8 +78,9 @@
 | fontFamily  | string | Example: "arial, sans-serif" |
 | fontWeight  | string | "bold" or "normal" |
 | labelAlign  | string | "left" "center" or "right" |
-| labelXOffset| number | 0 |
-| labelYOffset| number | 0 |
+| anchorPoint | point | "anchorPoint": {"type": "Point","coordinates": [49.948,20.02666667] |
+| anchorOffsetX | number | 0 negative is left, positive is right |
+| anchorOffsetY | number | 0 negative is up, positive is down (like on a Bitmap or BufferedImage)|
 | labelOutlineColor  | string | Hex string such as "#000000" |
 | labelOutlineWidth  | number | Example: 4 |
 | rotation| number | Text rotation in degrees |
@@ -134,6 +135,8 @@
 | description| string | User defined input |
 | symbolID| string | 20-30 digit code corresponding to a symbol |
 | wasClipped| boolean | False if the rendered symbol fit inside entirely within the bounding box |
+| textScaleSensitive| number | 0 = not sensitive.  Property not relevant if using anchorPoint and anchorOffsetX/Y |
+| symbolScaleSensitive| number | 0 = not sensitive, 1=arrow heads, 2=decorate line, like FLOT, 3=cross hatch fill (3 not relevant if using pattern image fill) |
 
 # 1.5.2 Metadata Geometry
 
@@ -172,24 +175,32 @@ WebRenderer.RenderSymbol2D("id", "Base Camp", "Control Measure / Command and Con
         "coordinates": [
           [
             [
-              49.3,
-              19.8
+              49.91984615,
+              20.03616667
             ],
             [
-              49.2,
-              19.4
+              49.936,
+              20.041
             ],
             [
-              49.6,
-              19.4
+              49.958,
+              20.042
             ],
             [
-              49.7,
-              19.8
+              49.97615385,
+              20.02666667
             ],
             [
-              49.3,
-              19.8
+              49.95938462,
+              20.01233333
+            ],
+            [
+              49.93507692,
+              20.01133333
+            ],
+            [
+              49.91984615,
+              20.03616667
             ]
           ]
         ]
@@ -198,7 +209,7 @@ WebRenderer.RenderSymbol2D("id", "Base Camp", "Control Measure / Command and Con
     {
       "type": "Feature",
       "properties": {
-        "label": "BC",
+        "label": "BC T",
         "pointRadius": 0,
         "fontColor": "#000000",
         "fontSize": "12pt",
@@ -206,8 +217,15 @@ WebRenderer.RenderSymbol2D("id", "Base Camp", "Control Measure / Command and Con
         "fontWeight": "bold",
         "labelAlign": "center",
         "labelBaseline": "alphabetic",
-        "labelXOffset": 0,
-        "labelYOffset": 0,
+        "anchorPoint": {
+          "type": "Point",
+          "coordinates": [
+            49.948,
+            20.02666667
+          ]
+        },
+        "anchorOffsetX": 0,
+        "anchorOffsetY": 6,
         "labelOutlineColor": "#FFFFFF",
         "labelOutlineWidth": 4,
         "rotation": 0,
@@ -216,8 +234,8 @@ WebRenderer.RenderSymbol2D("id", "Base Camp", "Control Measure / Command and Con
       "geometry": {
         "type": "Point",
         "coordinates": [
-          49.45,
-          19.59333333
+          49.948,
+          20.02566667
         ]
       }
     },
@@ -229,10 +247,12 @@ WebRenderer.RenderSymbol2D("id", "Base Camp", "Control Measure / Command and Con
       },
       "properties": {
         "id": "id",
-        "name": "Base Camp",
-        "description": "Control Measure / Command and Control Areas",
-        "symbolID": "110325000012050000000000000000",
-        "wasClipped": "false"
+        "name": "name",
+        "description": "description",
+        "symbolID": "100325000012050000000000000840",
+        "wasClipped": "false",
+        "textScaleSensitive": "0",
+        "symbolScaleSensitive": "0"
       }
     }
   ]
