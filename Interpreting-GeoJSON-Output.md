@@ -247,8 +247,8 @@ WebRenderer.RenderSymbol2D("id", "Base Camp", "Control Measure / Command and Con
       },
       "properties": {
         "id": "id",
-        "name": "name",
-        "description": "description",
+        "name": "Base Camp",
+        "description": "Control Measure / Command and Control Areas",
         "symbolID": "100325000012050000000000000840",
         "wasClipped": "false",
         "textScaleSensitive": "0",
