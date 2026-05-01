@@ -14,7 +14,11 @@ Libraries available here:
 1.1 FEATURES
 ------------
 
-Much of the API is the same between Android, Java and JavaScript. Differences will be noted.
+* Support for MilStd 2525 Dch1 (11), Ech1(15), NATO APP6D(10) and partial support for APP6Ev2 (16)(icons only)  
+* [Rendering icons](https://github.com/missioncommand/mil-sym-java/wiki/2525D--Renderer-Overview/_edit#22-singlepoint-icon-symbology) as a BufferedImage (Java), Bitmap (Android), and SVG.  
+* [Rendering of multipoints](https://github.com/missioncommand/mil-sym-java/wiki/2525D--Renderer-Overview/_edit#33-multipoint-symbology) as [GeoJSON](https://github.com/missioncommand/mil-sym-java/wiki/Interpreting-GeoJSON-Output), [GeoSVG](https://github.com/missioncommand/mil-sym-java/wiki/Interpreting-GeoSVG-Output) or as a [MilStdSymbol Object](https://github.com/missioncommand/mil-sym-java/wiki/Making-Use-of-MilStdSymbol) with all the information needed to draw on your map.  
+* [MSLookup](https://github.com/missioncommand/mil-sym-java/wiki/2525D--Renderer-Overview#5-mslookup) class to get information on any symbol such as point count, draw rule, applicable modifier, etc...  
+* The ability to add [custom icons](https://github.com/missioncommand/mil-sym-java/wiki/Adding-Custom-Symbols) to an existing symbol set.
 
 1.2 System Requirements
 -----------------------
@@ -24,6 +28,7 @@ Java Targeting Java 8.
 
 2 RENDERING
 ===========
+Much of the API is the same between Android, Java and JavaScript. Differences will be noted.
 
 2.1 CONFIGURING THE RENDERER FOR YOUR NEEDS
 -------------------------------------------
@@ -245,14 +250,18 @@ KML (deprecated, use GeoJson going forward) & MilStd Symbol rendering example:
     //Renderer must be set to use dash array for dashed lines.
     //Otherwise, the renderer will break the lines into multiple pieces to create the dashed line effect. 
     //ANDROID//sShapes.get(0).getShader()//returns a BitmapShader that should be used to tile fill the shape.//JAVA
-    //sShapes.get(0).getTexturePaint()//contains a BufferedImage. Use this, if present, to fill the shape assuming you can't use the BitmapShader in your implementation.\//ANDROID & JAVA//sShapes.get(0).getPatternFillImage()//returns a Bitmap or Buffered Image depending on the platform.
-    ////typically used for weather graphics.  //JavaScript//sShapes.get(0).getPatternFillImage()//returns an SVG String.
+    //sShapes.get(0).getTexturePaint()//contains a BufferedImage. Use this, if present, to fill the shape assuming you can't use the BitmapShader in your implementation.  
+    //ANDROID & JAVA//sShapes.get(0).getPatternFillImage()//returns a Bitmap or Buffered Image depending on the platform.
+    ////typically used for weather graphics.  
+    //JavaScript//sShapes.get(0).getPatternFillImage()//returns an SVG String.
     
     //Modifier info
     //RendererSettings.getMPModifierFont();//returns a Paint object
     //flot.getLineColor (typically you want the modifier text to match the line color of the symbol)
     //mShapes.get(0).getModifierString();
-    //mShapes.get(0).getModifierPosition();
+    //mShapes.get(0).getModifierPosition();//geo coordinate to place the label if your map doesn't support pixel offsets.
+    //mShapes.get(0).getModifierAnchor();//geo coordinate that is on the symbol. Use in combination with AnchorOffset
+    //mShapes.get(0).getModifierAnchorOffset();//pixel offset to place the label in relation to the Anchor point.
     //mShapes.get(0).getModifierAngle();
 ```
 
