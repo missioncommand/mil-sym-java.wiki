@@ -33,7 +33,7 @@ Much of the API is the same between Android, Java and JavaScript. Differences wi
 2.1 CONFIGURING THE RENDERER FOR YOUR NEEDS
 -------------------------------------------
 
-The “RendererSettings” object will let you set some default rendering values. It is accessible at "armyc2.c5isr.renderer.utilities.RendererSettings”.
+The [RendererSettings](https://missioncommand.github.io/javadoc/2525D/java/armyc2/c5isr/renderer/utilities/RendererSettings.html) object will let you set some default rendering values. It is accessible at "armyc2.c5isr.renderer.utilities.RendererSettings”.
 
 ```Java
 RendererSettings.getInstance().setCacheEnabled(true); //Does not apply to JavaScript or SVG Rendering
@@ -45,7 +45,7 @@ mir.init(this); //Android only, "this" being a Context
 2.2 SINGLEPOINT ICON SYMBOLOGY
 ------------------------------
 
-Singlepoint rendering is provided by the MilStdIconRenderer object  
+Singlepoint rendering is provided by the [MilStdIconRenderer](https://missioncommand.github.io/javadoc/2525D/java/armyc2/c5isr/renderer/MilStdIconRenderer.html) object.  
 You would typically render a single point via the code snippet below:
 
 ```Java
@@ -85,7 +85,7 @@ attributes.put(MilStdAttributes.PixelSize, "60");
 attributes.put(MilStdAttributes.KeepUnitRatio, "true");  
 ```
 
-MilStdAttributes.java contains all the modifier key constants for the attributes that can be applied to rendering.
+[MilStdAttributes](https://missioncommand.github.io/javadoc/2525D/java/armyc2/c5isr/renderer/utilities/MilStdAttributes.html) contains all the modifier key constants for the attributes that can be applied to rendering.
 
 #### 3.2.2.1 SIZE
 
@@ -121,7 +121,7 @@ Looking back at the call to render, you’ll see you get an object back. This ob
 ImageInfo ii = armyc2.c5isr.renderer.MilStdIconRenderer.RenderIcon("SUGDUSAT----***", modifiers, attributes);  
 ```
 
-What is returned is the ImageInfo object and it has the following functions available:
+What is returned is the [ImageInfo](https://missioncommand.github.io/javadoc/2525D/java/armyc2/c5isr/renderer/utilities/ImageInfo.html) object and it has the following functions available:
 
 #### 3.2.3.1 getImage()
 
@@ -143,12 +143,12 @@ Returns a rectangle object that represents the size of the entire image. (Androi
 
 Returns an ImageInfo object where space is added as necessary to make the image a square so that it will fit nicely in a tree node or for any other situation where consistent image size is important. So if you draw a friendly ground unit and the resultant image is 16x10, this function will return a version that is 16x16.
 
-### 3.2.4 GETTING YOUR IMAGE (SVGSymbolInfo) 
+### 3.2.4 GETTING YOUR IMAGE ([SVGSymbolInfo](https://missioncommand.github.io/javadoc/2525D/java/armyc2/c5isr/renderer/utilities/SVGSymbolInfo.html)) 
 
 Looking back at the call to render, you’ll see you get an object back. This object contains the SVG string along with some information about the image.
 
 ```Java
-SVGSymbolInfo si = armyc2.c5isr.renderer.MilStdIconRenderer.RenderSVG("110310000012080000000000000000", modifiers, attributes); \
+SVGSymbolInfo si = armyc2.c5isr.renderer.MilStdIconRenderer.RenderSVG("110310000012080000000000000000", modifiers, attributes); 
 ```
 
 #### 3.2.4.1 getSVG()
@@ -206,7 +206,7 @@ Returns a rectangle object that represents the size of the entire image. (Androi
 3.3 MULTIPOINT SYMBOLOGY
 ------------------------
 
-Multipoint rendering is provided by the armyc2.c5isr.web.render.WebRenderer object  
+Multipoint rendering is provided by the [armyc2.c5isr.web.render.WebRenderer](https://missioncommand.github.io/javadoc/2525D/java/armyc2/c5isr/web/render/WebRenderer.html) object  
 KML (deprecated, use GeoJson going forward) & MilStd Symbol rendering example:
 
 (Also, symbology standard will be going away as a parameter as that value is baked into the 2525D symbol code)
@@ -388,7 +388,7 @@ String geoJSON = WebRenderer.RenderBasicShape(id, name, description, BasicShapes
 
 ### 3.3.4 3D Basic Shape Rendering
 
-WebRenderer.RenderBasic3DShape() is used for rendering 3D basic shapes.
+[WebRenderer.RenderBasic3DShape()](https://missioncommand.github.io/javadoc/2525D/java/armyc2/c5isr/web/render/WebRenderer.html#RenderBasic3DShape(java.lang.String,java.lang.String,java.lang.String,int,java.lang.String,java.lang.String,double,java.lang.String,java.util.Map,java.util.Map,int)) is used for rendering 3D basic shapes.
 
 There are no symbol codes for basic shapes. Use the constants in Basic3DShapes to render a basic 3D shape.
 
@@ -415,7 +415,7 @@ String geoJSON = WebRenderer.RenderBasic3DShape(id, name, description, Basic3DSh
 4 SYMBOLUTILITIES
 =================
 
-armyc2.c5isr.renderer.utilities.SymbolUtilities is an object with various utility functions used to process symbolIDs. The two a user is most likely to use are below. Please look at the class for other functions that may be of use.
+[armyc2.c5isr.renderer.utilities.SymbolUtilities](https://missioncommand.github.io/javadoc/2525D/java/armyc2/c5isr/renderer/utilities/SymbolUtilities.html) is an object with various utility functions used to process symbolIDs. The two a user is most likely to use are below. Please look at the class for other functions that may be of use.
 
 4.1 GETBASICSYMBOLID
 --------------------
@@ -435,7 +435,7 @@ Use like: `SymbolUtilities.hasModifier(symbolID, Modifiers.B_ECHELON);`
 5 MSLookup
 ==========
 
-The MSLookup object will provide information about all the 2525D symbols that can be drawn.
+The [MSLookup](https://missioncommand.github.io/javadoc/2525D/java/armyc2/c5isr/renderer/utilities/MSLookup.html) object will provide information about all the 2525D symbols that can be drawn.
 
 5.1 getMSInfo
 -------------
@@ -461,7 +461,7 @@ This MSInfo object provides information such as:
 
 6 SectorModUtils
 ==========
-The SectorModUtils object will provide information about sector modifiers
+The [SectorModUtils](https://missioncommand.github.io/javadoc/2525D/java/armyc2/c5isr/renderer/utilities/SectorModUtils.html) object will provide information about sector modifiers
 
 6.1 getSectorModList
 -------------
