@@ -37,9 +37,9 @@ The “RendererSettings” object will let you set some default rendering values
 
 ```Java
 RendererSettings.getInstance().setCacheEnabled(true); //Does not apply to JavaScript or SVG Rendering
-//Initialize the Icon Renderer.C5Ren.initialize(path); //JavaScript only
 MilStdIconRenderer mir = MilStdIconRenderer.getInstance();
-mir.init(this); //Android only
+// var mir = C5Ren.MilStdIconRenderer.getInstance(); //JavaScript only
+mir.init(this); //Android only, "this" being a Context
 ```
 
 2.2 SINGLEPOINT ICON SYMBOLOGY
