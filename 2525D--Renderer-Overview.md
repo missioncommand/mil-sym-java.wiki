@@ -50,7 +50,7 @@ You would typically render a single point via the code snippet below:
 
 ```Java
 //Android and Java ports only:  
-ImageInfo ii = armyc2.c5isr.renderer.MilStdIconRenderer.Render("110310000012080000000000000000", modifiers, attributes);  
+ImageInfo ii = armyc2.c5isr.renderer.MilStdIconRenderer.RenderIcon("110310000012080000000000000000", modifiers, attributes);  
 
 //All 3 ports:  
 SVGSymbolInfo si = armyc2.c5isr.renderer.MilStdIconRenderer.RenderSVG("110310000012080000000000000000", modifiers, attributes); 
