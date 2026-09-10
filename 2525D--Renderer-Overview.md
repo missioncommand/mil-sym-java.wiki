@@ -113,7 +113,7 @@ Font overrides are now supported.  FontFamily (serif, sans-serif), FontSize and 
 
 Strict (ModifierPlacement_STRICT) or flexible (ModifierPlacement_FLEXIBLE) placement.  If strict, text modifiers will be spaced out as if all the values were populated.  If flexible, gaps from unpopulated modifiers will be removed and modifiers will collapse vertically towards the center.
 
-### 3.2.3 GETTING YOUR IMAGE (ImageInfo) (Android and Java)
+### 3.2.3 GETTING YOUR IMAGE ([ImageInfo](https://missioncommand.github.io/javadoc/2525D/java/armyc2/c5isr/renderer/utilities/ImageInfo.html)) (Android and Java)
 
 Looking back at the call to render, you’ll see you get an object back. This object contains the image along with some information about the image.
 
